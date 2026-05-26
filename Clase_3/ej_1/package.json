@@ -1,0 +1,14 @@
+{
+  "name": "observability-demo",
+  "version": "1.0.0",
+  "description": "Demo de Observabilidad: logging estructurado + métricas con Prometheus",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pino": "^10.3.1",
+    "prom-client": "^15.1.3"
+  }
+}

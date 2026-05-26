@@ -1,0 +1,15 @@
+{
+  "name": "observability-cache-demo",
+  "version": "1.0.0",
+  "description": "Demo: Comparación lectura disco vs cache con observabilidad",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "bench": "node bench.mjs"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pino": "^10.3.1",
+    "prom-client": "^15.1.3"
+  }
+}

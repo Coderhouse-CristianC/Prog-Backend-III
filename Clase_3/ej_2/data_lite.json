@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Producto A",
+    "descripcion": "Descripcion del producto A",
+    "precio": 5064.2837178812815,
+    "categoria": "electronica",
+    "stock": 266
+  },
+  {
+    "id": 2,
+    "nombre": "Producto B",
+    "descripcion": "Descripcion del producto B",
+    "precio": 9026.678720854836,
+    "categoria": "accesorios",
+    "stock": 176
+  },
+  {
+    "id": 3,
+    "nombre": "Producto C",
+    "descripcion": "Descripcion del producto C",
+    "precio": 6947.932301910036,
+    "categoria": "infraestructura",
+    "stock": 293
+  },
+  {
+    "id": 4,
+    "nombre": "Producto D",
+    "descripcion": "Descripcion del producto D",
+    "precio": 5297.879727787092,
+    "categoria": "software",
+    "stock": 208
+  },
+  {
+    "id": 5,
+    "nombre": "Producto E",
+    "descripcion": "Descripcion del producto E",
+    "precio": 4169.312154771219,
+    "categoria": "electronica",
+    "stock": 206
+  },
+  {
+    "id": 6,
+    "nombre": "Producto F",
+    "descripcion": "Descripcion del producto F",
+    "precio": 7259.239827090134,
+    "categoria": "accesorios",
+    "stock": 177
+  },
+  {
+    "id": 7,
+    "nombre": "Producto G",
+    "descripcion": "Descripcion del producto G",
+    "precio": 2716.53372117276,
+    "categoria": "infraestructura",
+    "stock": 81
+  },
+  {
+    "id": 8,
+    "nombre": "Producto H",
+    "descripcion": "Descripcion del producto H",
+    "precio": 9449.0523532572,
+    "categoria": "software",
+    "stock": 452
+  },
+  {
+    "id": 9,
+    "nombre": "Producto I",
+    "descripcion": "Descripcion del producto I",
+    "precio": 6633.761821695374,
+    "categoria": "electronica",
+    "stock": 483
+  },
+  {
+    "id": 10,
+    "nombre": "Producto J",
+    "descripcion": "Descripcion del producto J",
+    "precio": 8590.903903913872,
+    "categoria": "accesorios",
+    "stock": 268
+  }
+]
