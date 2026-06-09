@@ -1,0 +1,14 @@
+{
+  "name": "swagger-clase-ejemplo2",
+  "version": "1.0.0",
+  "description": "API de ejemplo con swagger-jsdoc - Coderhouse",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  }
+}

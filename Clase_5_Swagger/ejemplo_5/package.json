@@ -1,0 +1,11 @@
+{
+  "name": "swagger-clase-ejemplo5",
+  "version": "1.0.0",
+  "description": "Mock Server con Prism - Coderhouse",
+  "scripts": {
+    "mock": "prism mock swagger.yaml"
+  },
+  "devDependencies": {
+    "@stoplight/prism-cli": "^5.0.0"
+  }
+}
